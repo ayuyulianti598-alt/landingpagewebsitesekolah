@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SMK Negeri 1 Nusantara - Membangun Generasi Cerdas, Kreatif, dan Berprestasi. Informasi profil sekolah, program keahlian, fasilitas, prestasi, berita, dan PPDB." />
+  <title>SMK Negeri 1 Nusantara | Membangun Generasi Cerdas, Kreatif, dan Berprestasi</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#beranda" class="navbar__brand" aria-label="Beranda SMK Negeri 1 Nusantara">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="#1D4ED8" />
+            <path d="M20 7L32 13L20 19L8 13L20 7Z" fill="#FBBF24" />
+            <path d="M11 16.5V25.5C11 28.5 15 31 20 31C25 31 29 28.5 29 25.5V16.5L20 21L11 16.5Z" fill="#FFFFFF" />
+            <circle cx="31" cy="24" r="2" fill="#FBBF24" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">SMKN 1 Nusantara</span>
+          <span class="brand-tagline">Unggul &amp; Berkarakter</span>
+        </div>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+          <li class="nav-dropdown">
+            <button type="button" class="nav-link nav-dropdown__toggle" aria-expanded="false" aria-haspopup="true">
+              Profil Sekolah
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#profil" class="dropdown-link">Sejarah &amp; Visi Misi</a></li>
+              <li><a href="#sambutan" class="dropdown-link">Sambutan Kepala Sekolah</a></li>
+              <li><a href="#statistik" class="dropdown-link">Statistik Sekolah</a></li>
+              <li><a href="#galeri" class="dropdown-link">Galeri Kegiatan</a></li>
+            </ul>
+          </li>
+          <li><a href="#program" class="nav-link">Program Keahlian</a></li>
+          <li><a href="#fasilitas" class="nav-link">Fasilitas</a></li>
+          <li><a href="#prestasi" class="nav-link">Prestasi</a></li>
+          <li><a href="#berita" class="nav-link">Berita</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+        <a href="#ppdb" class="btn btn-yellow navbar__cta-mobile">Daftar Sekarang</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#ppdb" class="btn btn-yellow navbar__cta">Daftar Sekarang</a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== HERO SECTION ======================== -->
+    <section class="hero" id="beranda">
+      <div class="hero__bg" role="img" aria-label="Gedung dan lingkungan SMK Negeri 1 Nusantara"></div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <span class="hero__badge animate-hero">Terakreditasi A &bull; Sekolah Pusat Keunggulan</span>
+        <h1 class="hero__title animate-hero">
+          Membangun Generasi <span>Cerdas, Kreatif,</span> dan Berprestasi
+        </h1>
+        <p class="hero__desc animate-hero">
+          SMK Negeri 1 Nusantara menghadirkan pendidikan vokasi modern berbasis teknologi, karakter unggul, dan kemitraan industri untuk mencetak lulusan siap kerja, berwirausaha, dan melanjutkan ke perguruan tinggi.
+        </p>
+        <div class="hero__buttons animate-hero">
+          <a href="#profil" class="btn btn-yellow btn-lg">
+            Jelajahi Sekolah
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+            </svg>
+          </a>
+          <a href="#ppdb" class="btn btn-outline-white btn-lg">Pendaftaran Siswa Baru</a>
+        </div>
+
+        <div class="hero__highlights animate-hero">
+          <div class="hero__highlight-item">
+            <strong>100%</strong>
+            <span>Kurikulum Merdeka &amp; Industri</span>
+          </div>
+          <div class="hero__highlight-item">
+            <strong>50+</strong>
+            <span>Mitra Perusahaan Nasional</span>
+          </div>
+          <div class="hero__highlight-item">
+            <strong>94%</strong>
+            <span>Serapan Lulusan Tersalurkan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROFIL SEKOLAH ======================== -->
+    <section class="section" id="profil">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Profil Sekolah</span>
+          <h2 class="section-title">Mengenal SMK Negeri 1 Nusantara</h2>
+          <p class="section-desc">Komitmen kami adalah menghadirkan ekosistem belajar yang inspiratif, adaptif terhadap perkembangan teknologi, dan berlandaskan nilai luhur bangsa.</p>
+        </div>
+
+        <div class="profil-grid">
+          <div class="profil-card reveal">
+            <div class="profil-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <h3>Sejarah Singkat</h3>
+            <p>
+              Didirikan pada tahun <strong>1998</strong>, SMK Negeri 1 Nusantara berawal dari tiga ruang kelas sederhana dengan misi mencetak tenaga terampil di bidang teknologi dan bisnis. Kini, sekolah kami telah berkembang menjadi salah satu SMK rujukan nasional dengan fasilitas laboratorium modern dan akreditasi A.
+            </p>
+          </div>
+
+          <div class="profil-card reveal">
+            <div class="profil-card__icon profil-card__icon--yellow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3>Visi Sekolah</h3>
+            <p>
+              &ldquo;Menjadi Sekolah Menengah Kejuruan unggul yang menghasilkan lulusan cerdas, kreatif, berakhlak mulia, berdaya saing global, dan berwawasan lingkungan pada tahun 2030.&rdquo;
+            </p>
+          </div>
+
+          <div class="profil-card profil-card--full reveal">
+            <div class="profil-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3>Misi Sekolah</h3>
+            <ul class="misi-list">
+              <li>Menyelenggarakan pembelajaran berbasis proyek (<em>Project-Based Learning</em>) yang selaras dengan kebutuhan dunia usaha dan dunia industri (DUDI).</li>
+              <li>Mengembangkan potensi akademik, kreativitas digital, dan jiwa kewirausahaan peserta didik secara berkelanjutan.</li>
+              <li>Membentuk karakter siswa yang disiplin, jujur, kolaboratif, serta peduli terhadap lingkungan sosial.</li>
+              <li>Memperluas jejaring kemitraan strategis dengan perusahaan nasional dan multinasional untuk program magang serta penyaluran kerja.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sambutan Kepala Sekolah -->
+        <div class="sambutan-box reveal" id="sambutan">
+          <div class="sambutan-box__image">
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80"
+              alt="Drs. H. Ahmad Fauzi, M.Pd. - Kepala SMK Negeri 1 Nusantara"
+              loading="lazy"
+            />
+            <div class="sambutan-box__badge">Kepala Sekolah</div>
+          </div>
+          <div class="sambutan-box__content">
+            <span class="section-subtitle">Sambutan Kepala Sekolah</span>
+            <h3>Drs. H. Ahmad Fauzi, M.Pd.</h3>
+            <blockquote>
+              &ldquo;Assalamu&rsquo;alaikum Warahmatullahi Wabarakatuh. Selamat datang di website resmi SMK Negeri 1 Nusantara. Di era transformasi digital yang bergerak cepat, kami berkomitmen membekali setiap siswa bukan hanya dengan keahlian teknis yang relevan, tetapi juga integritas moral dan kemampuan berinovasi. Mari bersama wujudkan masa depan gemilang bagi putra-putri terbaik bangsa.&rdquo;
+            </blockquote>
+            <div class="sambutan-meta">
+              <span>NIP. 19690412 199503 1 004</span>
+              <span>&bull;</span>
+              <span>SMK Negeri 1 Nusantara</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROGRAM KEAHLIAN ======================== -->
+    <section class="section section--tinted" id="program">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Program Keahlian</span>
+          <h2 class="section-title">Pilihan Jurusan Unggulan</h2>
+          <p class="section-desc">Lima program keahlian terakreditasi yang dirancang bersama praktisi industri untuk menjawab kebutuhan karier masa depan.</p>
+        </div>
+
+        <div class="program-grid">
+          <!-- RPL -->
+          <article class="program-card reveal">
+            <div class="program-card__media">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Rekayasa Perangkat Lunak" loading="lazy" />
+              <span class="program-card__tag">RPL</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Rekayasa Perangkat Lunak</h3>
+              <p>Mempelajari pengembangan aplikasi web, mobile, basis data, UI/UX, serta rekayasa sistem perangkat lunak modern.</p>
+              <button type="button" class="btn btn-primary btn-sm open-program-modal" data-program="rpl">Selengkapnya</button>
+            </div>
+          </article>
+
+          <!-- TKJ -->
+          <article class="program-card reveal">
+            <div class="program-card__media">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Teknik Komputer dan Jaringan" loading="lazy" />
+              <span class="program-card__tag">TKJ</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Teknik Komputer dan Jaringan</h3>
+              <p>Fokus pada infrastruktur jaringan, administrasi server, cloud computing, fiber optik, dan keamanan siber dasar.</p>
+              <button type="button" class="btn btn-primary btn-sm open-program-modal" data-program="tkj">Selengkapnya</button>
+            </div>
+          </article>
+
+          <!-- DKV -->
+          <article class="program-card reveal">
+            <div class="program-card__media">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="Desain Komunikasi Visual" loading="lazy" />
+              <span class="program-card__tag">DKV</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Desain Komunikasi Visual</h3>
+              <p>Mengasah kreativitas di bidang desain grafis, ilustrasi digital, fotografi, videografi, dan animasi kreatif.</p>
+              <button type="button" class="btn btn-primary btn-sm open-program-modal" data-program="dkv">Selengkapnya</button>
+            </div>
+          </article>
+
+          <!-- Akuntansi -->
+          <article class="program-card reveal">
+            <div class="program-card__media">
+              <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="Akuntansi" loading="lazy" />
+              <span class="program-card__tag">AKL</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Akuntansi</h3>
+              <p>Menguasai pembukuan keuangan perusahaan, perpajakan, audit dasar, serta aplikasi akuntansi komputerisasi.</p>
+              <button type="button" class="btn btn-primary btn-sm open-program-modal" data-program="akuntansi">Selengkapnya</button>
+            </div>
+          </article>
+
+          <!-- Bisnis Digital -->
+          <article class="program-card reveal">
+            <div class="program-card__media">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Bisnis Digital" loading="lazy" />
+              <span class="program-card__tag">BD</span>
+            </div>
+            <div class="program-card__body">
+              <h3>Bisnis Digital</h3>
+              <p>Mempelajari strategi pemasaran digital, e-commerce, manajemen ritel modern, branding, dan analisis pasar online.</p>
+              <button type="button" class="btn btn-primary btn-sm open-program-modal" data-program="bisnis">Selengkapnya</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== FASILITAS SEKOLAH ======================== -->
+    <section class="section" id="fasilitas">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Fasilitas Sekolah</span>
+          <h2 class="section-title">Sarana &amp; Prasarana Modern</h2>
+          <p class="section-desc">Lingkungan belajar yang nyaman dan lengkap untuk menunjang teori maupun praktik kejuruan siswa.</p>
+        </div>
+
+        <div class="facility-grid">
+          <figure class="facility-card reveal">
+            <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80" alt="Ruang Kelas Nyaman dan Ber-AC" loading="lazy" />
+            <figcaption class="facility-card__overlay">
+              <h3>Ruang Kelas</h3>
+              <p>Ruang belajar ergonomis dilengkapi smart TV, proyektor, dan pendingin ruangan.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Laboratorium Komputer" loading="lazy" />
+            <figcaption class="facility-card__overlay">
+              <h3>Laboratorium Komputer</h3>
+              <p>6 unit lab komputer spesifikasi tinggi dengan jaringan internet fiber optik berkecepatan tinggi.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Perpustakaan Digital" loading="lazy" />
+            <figcaption class="facility-card__overlay">
+              <h3>Perpustakaan</h3>
+              <p>Koleksi ribuan buku fisik &amp; e-book serta area baca tenang yang nyaman bagi siswa.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=80" alt="Lapangan Olahraga Multifungsi" loading="lazy" />
+            <figcaption class="facility-card__overlay">
+              <h3>Lapangan Olahraga</h3>
+              <p>Lapangan basket, futsal, dan voli berstandar untuk kegiatan olahraga &amp; ekstrakurikuler.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal">
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80" alt="Aula Sekolah Serbaguna" loading="lazy" />
+            <figcaption class="facility-card__overlay">
+              <h3>Aula Sekolah</h3>
+              <p>Kapasitas 600 orang untuk seminar industri, wisuda, pentas seni, dan rapat akbar.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="facility-card reveal">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80" alt="Ruang Praktik Kejuruan" loading="lazy" />
+            <figcaption class="facility-card__overlay">
+              <h3>Ruang Praktik</h3>
+              <p>Workshop praktik standar industri untuk simulasi kerja nyata sesuai kompetensi keahlian.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PRESTASI SEKOLAH ======================== -->
+    <section class="section section--tinted" id="prestasi">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Prestasi Sekolah</span>
+          <h2 class="section-title">Jejak Juara Siswa &amp; Sekolah</h2>
+          <p class="section-desc">Dedikasi siswa dan pembina menghasilkan berbagai penghargaan di tingkat kabupaten, provinsi, hingga nasional.</p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter Prestasi">
+          <button type="button" class="filter-tab active" data-filter="all">Semua Prestasi</button>
+          <button type="button" class="filter-tab" data-filter="akademik">Akademik</button>
+          <button type="button" class="filter-tab" data-filter="nonakademik">Nonakademik</button>
+        </div>
+
+        <div class="prestasi-grid" id="prestasiGrid">
+          <article class="prestasi-card reveal" data-category="akademik">
+            <div class="prestasi-card__top">
+              <span class="badge badge-blue">Akademik</span>
+              <span class="badge badge-yellow">Tingkat Nasional</span>
+            </div>
+            <h3>Juara 1 LKS Web Technologies</h3>
+            <p>Meraih medali emas pada ajang Lomba Kompetensi Siswa (LKS) tingkat nasional kategori pengembangan aplikasi web modern.</p>
+            <div class="prestasi-card__footer">
+              <span>2026 &bull; Jakarta</span>
+            </div>
+          </article>
+
+          <article class="prestasi-card reveal" data-category="akademik">
+            <div class="prestasi-card__top">
+              <span class="badge badge-blue">Akademik</span>
+              <span class="badge badge-green">Tingkat Provinsi</span>
+            </div>
+            <h3>Juara 1 Olimpiade Akuntansi Vokasi</h3>
+            <p>Tim Akuntansi SMK Negeri 1 Nusantara berhasil mengungguli 45 sekolah se-provinsi dalam studi kasus laporan keuangan.</p>
+            <div class="prestasi-card__footer">
+              <span>2025 &bull; Jawa Barat</span>
+            </div>
+          </article>
+
+          <article class="prestasi-card reveal" data-category="nonakademik">
+            <div class="prestasi-card__top">
+              <span class="badge badge-purple">Nonakademik</span>
+              <span class="badge badge-yellow">Tingkat Nasional</span>
+            </div>
+            <h3>Juara 2 Festival Film Pendek Pelajar</h3>
+            <p>Karya sinematografi siswa jurusan DKV mendapatkan apresiasi juri nasional untuk kategori penyutradaraan terbaik.</p>
+            <div class="prestasi-card__footer">
+              <span>2025 &bull; Yogyakarta</span>
+            </div>
+          </article>
+
+          <article class="prestasi-card reveal" data-category="nonakademik">
+            <div class="prestasi-card__top">
+              <span class="badge badge-purple">Nonakademik</span>
+              <span class="badge badge-green">Tingkat Provinsi</span>
+            </div>
+            <h3>Juara 1 Turnamen Basket Pelajar (DBL)</h3>
+            <p>Tim basket putra sekolah mempertahankan gelar juara bertahan pada kejuaraan basket pelajar tingkat provinsi.</p>
+            <div class="prestasi-card__footer">
+              <span>2025 &bull; Bandung</span>
+            </div>
+          </article>
+
+          <article class="prestasi-card reveal" data-category="akademik">
+            <div class="prestasi-card__top">
+              <span class="badge badge-blue">Akademik</span>
+              <span class="badge badge-slate">Tingkat Kabupaten</span>
+            </div>
+            <h3>Juara 1 Lomba Jaringan &amp; Mikrotik</h3>
+            <p>Siswa jurusan TKJ meraih skor tertinggi dalam konfigurasi routing, firewall, dan troubleshooting jaringan kabupaten.</p>
+            <div class="prestasi-card__footer">
+              <span>2026 &bull; Kabupaten</span>
+            </div>
+          </article>
+
+          <article class="prestasi-card reveal" data-category="nonakademik">
+            <div class="prestasi-card__top">
+              <span class="badge badge-purple">Nonakademik</span>
+              <span class="badge badge-slate">Tingkat Kabupaten</span>
+            </div>
+            <h3>Juara Umum Lomba Paskibra &amp; Pramuka</h3>
+            <p>Ekstrakurikuler Paskibra dan Pramuka memborong piala bergilir untuk kategori ketangkasan baris-berbaris.</p>
+            <div class="prestasi-card__footer">
+              <span>2025 &bull; Kabupaten</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== STATISTIK SEKOLAH ======================== -->
+    <section class="stats-section" id="statistik">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-number" data-target="1280" data-suffix="+">0</div>
+            <div class="stat-label">Jumlah Siswa Aktif</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" data-target="78" data-suffix="">0</div>
+            <div class="stat-label">Jumlah Guru &amp; Tendik</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" data-target="5400" data-suffix="+">0</div>
+            <div class="stat-label">Jumlah Alumni Sukses</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number" data-target="5" data-suffix="">0</div>
+            <div class="stat-label">Program Keahlian</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== BERITA DAN INFORMASI ======================== -->
+    <section class="section" id="berita">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Berita &amp; Informasi</span>
+          <h2 class="section-title">Kabar Terbaru Sekolah</h2>
+          <p class="section-desc">Ikuti informasi kegiatan, pengumuman akademik, dan kolaborasi industri terbaru dari SMK Negeri 1 Nusantara.</p>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card reveal">
+            <div class="news-card__media">
+              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="Penandatanganan MoU dengan Industri Teknologi" loading="lazy" />
+            </div>
+            <div class="news-card__body">
+              <time class="news-date" datetime="2026-12-10">10 Desember 2026</time>
+              <h3>Penandatanganan MoU Kelas Industri dengan 12 Perusahaan Teknologi</h3>
+              <p>SMK Negeri 1 Nusantara resmi menjalin kemitraan baru untuk program sinkronisasi kurikulum, guru tamu, dan rekrutmen lulusan.</p>
+              <button type="button" class="news-link open-news-modal" data-news="news1">
+                Baca Selengkapnya &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="news-card reveal">
+            <div class="news-card__media">
+              <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="Pameran Karya Proyek Siswa" loading="lazy" />
+            </div>
+            <div class="news-card__body">
+              <time class="news-date" datetime="2026-11-28">28 November 2026</time>
+              <h3>Gebyar Pameran Karya Inovasi Siswa &amp; Expo Kewirausahaan 2026</h3>
+              <p>Ratusan produk aplikasi, desain kreatif, hingga produk bisnis digital siswa dipamerkan kepada masyarakat dan mitra industri.</p>
+              <button type="button" class="news-link open-news-modal" data-news="news2">
+                Baca Selengkapnya &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="news-card reveal">
+            <div class="news-card__media">
+              <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Workshop Kesiapan Karier Kelas XII" loading="lazy" />
+            </div>
+            <div class="news-card__body">
+              <time class="news-date" datetime="2026-11-15">15 November 2026</time>
+              <h3>Workshop Kesiapan Karier &amp; Sertifikasi Kompetensi BNSP Kelas XII</h3>
+              <p>Seluruh siswa tingkat akhir mengikuti pembekalan uji kompetensi keahlian agar mengantongi sertifikat resmi berstandar nasional.</p>
+              <button type="button" class="news-link open-news-modal" data-news="news3">
+                Baca Selengkapnya &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== GALERI KEGIATAN (SLIDER / CAROUSEL) ======================== -->
+    <section class="section section--tinted" id="galeri">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Galeri Kegiatan</span>
+          <h2 class="section-title">Momen &amp; Aktivitas Siswa</h2>
+          <p class="section-desc">Dokumentasi berbagai kegiatan belajar, upacara, ekstrakurikuler, praktik kejuruan, hingga perayaan prestasi di sekolah.</p>
+        </div>
+
+        <div class="carousel reveal" id="galleryCarousel" aria-roledescription="carousel">
+          <div class="carousel__viewport">
+            <div class="carousel__track" id="carouselTrack">
+              <div class="carousel__slide">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80" alt="Kegiatan Belajar Mengajar" loading="lazy" />
+                <div class="carousel__caption">
+                  <span class="badge badge-yellow">Akademik</span>
+                  <h3>Kegiatan Belajar Mengajar</h3>
+                  <p>Suasana diskusi interaktif di kelas berbasis proyek dengan bimbingan guru profesional.</p>
+                </div>
+              </div>
+
+              <div class="carousel__slide">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80" alt="Upacara Bendera" loading="lazy" />
+                <div class="carousel__caption">
+                  <span class="badge badge-blue">Nasionalisme</span>
+                  <h3>Upacara Bendera</h3>
+                  <p>Pembinaan karakter disiplin dan cinta tanah air setiap hari Senin di lapangan utama sekolah.</p>
+                </div>
+              </div>
+
+              <div class="carousel__slide">
+                <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1200&q=80" alt="Kegiatan Ekstrakurikuler" loading="lazy" />
+                <div class="carousel__caption">
+                  <span class="badge badge-yellow">Bakat &amp; Minat</span>
+                  <h3>Kegiatan Ekstrakurikuler</h3>
+                  <p>Lebih dari 18 ekstrakurikuler aktif mulai dari Robotik, Pramuka, Basket, hingga Paduan Suara.</p>
+                </div>
+              </div>
+
+              <div class="carousel__slide">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80" alt="Kegiatan Praktik Siswa" loading="lazy" />
+                <div class="carousel__caption">
+                  <span class="badge badge-blue">Vokasi</span>
+                  <h3>Kegiatan Praktik Siswa</h3>
+                  <p>Siswa mengaplikasikan keterampilan teknis langsung di laboratorium dan studio praktik sekolah.</p>
+                </div>
+              </div>
+
+              <div class="carousel__slide">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80" alt="Kegiatan Lomba dan Perayaan Sekolah" loading="lazy" />
+                <div class="carousel__caption">
+                  <span class="badge badge-yellow">Event Sekolah</span>
+                  <h3>Kegiatan Lomba &amp; Perayaan Sekolah</h3>
+                  <p>Semarak peringatan hari besar nasional, pentas seni tahunan, dan kompetisi antarkelas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="carousel__btn carousel__btn--prev" id="carouselPrev" aria-label="Slide sebelumnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+          </button>
+          <button type="button" class="carousel__btn carousel__btn--next" id="carouselNext" aria-label="Slide berikutnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+          </button>
+
+          <div class="carousel__dots" id="carouselDots" aria-label="Pilih slide galeri"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PENDAFTARAN SISWA BARU (PPDB) ======================== -->
+    <section class="section ppdb-section" id="ppdb">
+      <div class="container">
+        <div class="ppdb-wrapper reveal">
+          <div class="ppdb-info">
+            <span class="badge badge-yellow">PPDB Tahun Ajaran 2027/2028</span>
+            <h2>Penerimaan Peserta Didik Baru</h2>
+            <p>
+              Bergabunglah bersama SMK Negeri 1 Nusantara! Pendaftaran dibuka secara online dan offline bagi lulusan SMP/MTs sederajat yang siap berkembang bersama kami.
+            </p>
+
+            <div class="ppdb-columns">
+              <div class="ppdb-box">
+                <h3>Persyaratan Pendaftaran</h3>
+                <ul>
+                  <li>Fotokopi Ijazah / Surat Keterangan Lulus (SKL) SMP/MTs.</li>
+                  <li>Fotokopi Kartu Keluarga (KK) dan Akta Kelahiran.</li>
+                  <li>Pas foto berwarna ukuran 3x4 sebanyak 4 lembar.</li>
+                  <li>Rapor semester 1&ndash;5 SMP/MTs yang dilegalisir.</li>
+                  <li>Surat keterangan sehat dari fasilitas kesehatan.</li>
+                </ul>
+              </div>
+
+              <div class="ppdb-box">
+                <h3>Jadwal Pendaftaran</h3>
+                <ul class="schedule-list">
+                  <li><strong>Gelombang 1:</strong> 10 Mei &ndash; 30 Mei 2027</li>
+                  <li><strong>Gelombang 2:</strong> 05 Juni &ndash; 25 Juni 2027</li>
+                  <li><strong>Tes Minat &amp; Bakat:</strong> 28 Juni 2027</li>
+                  <li><strong>Pengumuman Kelulusan:</strong> 02 Juli 2027</li>
+                  <li><strong>Daftar Ulang:</strong> 03 Juli &ndash; 08 Juli 2027</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="ppdb-cta-row">
+              <button type="button" class="btn btn-yellow btn-lg" id="openPpdbModalBtn">
+                Daftar Sekarang
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+                </svg>
+              </button>
+              <a href="#kontak" class="btn btn-outline-white btn-lg">Tanya Panitia PPDB</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== KONTAK DAN LOKASI ======================== -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Kontak &amp; Lokasi</span>
+          <h2 class="section-title">Hubungi Kami</h2>
+          <p class="section-desc">Silakan hubungi kami untuk informasi seputar sekolah, kemitraan industri, maupun pendaftaran siswa baru.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+              </div>
+              <div>
+                <h3>Alamat Sekolah</h3>
+                <p>Jl. Pendidikan Nusantara No. 123, Kec. Sukamaju, Kota Harapan 40115</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
+              </div>
+              <div>
+                <h3>Nomor Telepon</h3>
+                <p>(022) 7234-5678 / 0812-3456-7890 (WhatsApp Layanan)</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+              </div>
+              <div>
+                <h3>Email Sekolah</h3>
+                <p>info@smkn1nusantara.sch.id</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              </div>
+              <div>
+                <h3>Jam Operasional</h3>
+                <p>Senin &ndash; Jumat: 07.00 &ndash; 16.00 WIB<br />Sabtu: 08.00 &ndash; 13.00 WIB</p>
+              </div>
+            </div>
+
+            <div class="map-container">
+              <iframe
+                title="Peta Lokasi SMK Negeri 1 Nusantara"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.902932292381!2d107.61612631477274!3d-6.902204995012695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e64c5e8866e5%3A0x37be7ac9d575f7ed!2sGedung%20Sate!5e0!3m2!1sid!2sid!4v1690000000000!5m2!1sid!2sid"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <h3>Kirim Pesan</h3>
+            <p class="form-subtitle">Punya pertanyaan? Isi formulir di bawah ini dan tim kami akan membalas secepatnya.</p>
+
+            <div class="form-group">
+              <label for="contactName">Nama Lengkap <span>*</span></label>
+              <input type="text" id="contactName" name="name" placeholder="Masukkan nama lengkap Anda" required />
+              <small class="error-msg" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Alamat Email <span>*</span></label>
+              <input type="email" id="contactEmail" name="email" placeholder="contoh@email.com" required />
+              <small class="error-msg" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subjek <span>*</span></label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Misal: Informasi PPDB / Kunjungan Industri" required />
+              <small class="error-msg" id="subjectError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Pesan <span>*</span></label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tulis pesan Anda secara lengkap..." required></textarea>
+              <small class="error-msg" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Kirim Pesan</button>
+            <div class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#beranda" class="navbar__brand">
+            <div class="brand-logo" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="10" fill="#2563EB" />
+                <path d="M20 7L32 13L20 19L8 13L20 7Z" fill="#FBBF24" />
+                <path d="M11 16.5V25.5C11 28.5 15 31 20 31C25 31 29 28.5 29 25.5V16.5L20 21L11 16.5Z" fill="#FFFFFF" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name">SMKN 1 Nusantara</span>
+              <span class="brand-tagline">Unggul &amp; Berkarakter</span>
+            </div>
+          </a>
+          <p>
+            Sekolah Menengah Kejuruan berbasis teknologi dan karakter yang berkomitmen mencetak generasi cerdas, kreatif, dan berdaya saing global.
+          </p>
+          <div class="social-links" aria-label="Media Sosial Sekolah">
+            <a href="#beranda" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 2A3.75 3.75 0 004 7.75v8.5A3.75 3.75 0 007.75 20h8.5A3.75 3.75 0 0020 16.25v-8.5A3.75 3.75 0 0016.25 4h-8.5zm9.5 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z" /></svg>
+            </a>
+            <a href="#beranda" aria-label="YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 7.19a2.75 2.75 0 00-1.94-1.95C17.93 4.75 12 4.75 12 4.75s-5.93 0-7.64.49A2.75 2.75 0 002.42 7.2 28.6 28.6 0 002 12a28.6 28.6 0 00.42 4.81 2.75 2.75 0 001.94 1.95c1.71.49 7.64.49 7.64.49s5.93 0 7.64-.49a2.75 2.75 0 001.94-1.95A28.6 28.6 0 0022 12a28.6 28.6 0 00-.42-4.81zM10 15.25v-6.5L15.5 12 10 15.25z" /></svg>
+            </a>
+            <a href="#beranda" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.87.24-1.46 1.49-1.46H16.7V5c-.3-.04-1.33-.13-2.53-.13-2.5 0-4.22 1.53-4.22 4.33V11H7.2v3h2.75v8h3.55z" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil Sekolah</a></li>
+            <li><a href="#program">Program Keahlian</a></li>
+            <li><a href="#fasilitas">Fasilitas</a></li>
+            <li><a href="#prestasi">Prestasi</a></li>
+            <li><a href="#berita">Berita</a></li>
+            <li><a href="#ppdb">PPDB Online</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__contact">
+          <h4>Informasi Kontak</h4>
+          <ul>
+            <li>Jl. Pendidikan Nusantara No. 123, Kota Harapan</li>
+            <li>Telepon: (022) 7234-5678</li>
+            <li>Email: info@smkn1nusantara.sch.id</li>
+            <li>Senin &ndash; Jumat: 07.00 &ndash; 16.00 WIB</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 SMK Negeri 1 Nusantara. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== TOMBOL KEMBALI KE ATAS ======================== -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- ======================== MODAL DETAIL (PROGRAM & BERITA) ======================== -->
+  <div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="infoModal"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal="infoModal" aria-label="Tutup dialog">&times;</button>
+      <span class="badge badge-blue" id="infoModalTag">Informasi</span>
+      <h3 id="infoModalTitle">Judul</h3>
+      <div class="modal__body" id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ======================== MODAL FORMULIR PPDB ======================== -->
+  <div class="modal" id="ppdbModal" role="dialog" aria-modal="true" aria-labelledby="ppdbModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="ppdbModal"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal="ppdbModal" aria-label="Tutup formulir PPDB">&times;</button>
+      <span class="badge badge-yellow">Formulir PPDB 2027/2028</span>
+      <h3 id="ppdbModalTitle">Pendaftaran Siswa Baru</h3>
+      <form id="ppdbForm" class="ppdb-form" novalidate>
+        <div class="form-group">
+          <label for="ppdbName">Nama Lengkap Calon Siswa <span>*</span></label>
+          <input type="text" id="ppdbName" required placeholder="Sesuai ijazah / akta kelahiran" />
+        </div>
+        <div class="form-group">
+          <label for="ppdbSchool">Asal Sekolah (SMP/MTs) <span>*</span></label>
+          <input type="text" id="ppdbSchool" required placeholder="Contoh: SMPN 2 Kota Harapan" />
+        </div>
+        <div class="form-group">
+          <label for="ppdbMajor">Pilihan Program Keahlian <span>*</span></label>
+          <select id="ppdbMajor" required>
+            <option value="">-- Pilih Program Keahlian --</option>
+            <option value="RPL">Rekayasa Perangkat Lunak (RPL)</option>
+            <option value="TKJ">Teknik Komputer dan Jaringan (TKJ)</option>
+            <option value="DKV">Desain Komunikasi Visual (DKV)</option>
+            <option value="Akuntansi">Akuntansi</option>
+            <option value="Bisnis Digital">Bisnis Digital</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="ppdbPhone">Nomor WhatsApp Aktif <span>*</span></label>
+          <input type="tel" id="ppdbPhone" required placeholder="08xxxxxxxxxx" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Kirim Pendaftaran</button>
+        <div class="form-feedback" id="ppdbFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
